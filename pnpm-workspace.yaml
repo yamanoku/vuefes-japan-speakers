@@ -16,7 +16,7 @@ catalogs:
     "@playwright/test": 1.65.2
     "@vue/test-utils": 2.6.0
     happy-dom: 21.0.4
-    playwright: 1.65.1
+    playwright: 1.65.2
     vitest: 5.1.2
   typescript:
     "@types/node": 26.6.11
