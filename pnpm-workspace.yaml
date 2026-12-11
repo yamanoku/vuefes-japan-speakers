@@ -13,7 +13,7 @@ catalogs:
   test:
     "@mizchi/mutator": 0.5.8
     "@mizchi/mutator-playwright": 0.5.8
-    "@playwright/test": 1.65.2
+    "@playwright/test": 1.66.0
     "@vue/test-utils": 2.6.0
     happy-dom: 21.0.4
     playwright: 1.65.2
