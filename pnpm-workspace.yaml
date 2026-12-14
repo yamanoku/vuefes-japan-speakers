@@ -19,7 +19,7 @@ catalogs:
     playwright: 1.65.2
     vitest: 5.1.2
   typescript:
-    "@types/node": 26.6.11
+    "@types/node": 26.6.12
     tsrs: 7.1.0-beta.tsrs3
     typescript: 7.0.2
   vite:
