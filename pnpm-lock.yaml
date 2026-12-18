@@ -207,8 +207,8 @@ catalogs:
       specifier: 0.5.9
       version: 0.5.9
     '@playwright/test':
-      specifier: 1.66.0
-      version: 1.66.0
+      specifier: 1.66.1
+      version: 1.66.1
     '@vue/test-utils':
       specifier: 2.6.0
       version: 2.6.0
@@ -290,13 +290,13 @@ importers:
     devDependencies:
       '@mizchi/mutator':
         specifier: catalog:test
-        version: 0.5.9(@playwright/test@1.66.0)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+        version: 0.5.9(@playwright/test@1.66.1)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
       '@mizchi/mutator-playwright':
         specifier: catalog:test
-        version: 0.5.9(@playwright/test@1.66.0)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))
+        version: 0.5.9(@playwright/test@1.66.1)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))
       '@playwright/test':
         specifier: catalog:test
-        version: 1.66.0
+        version: 1.66.1
       '@types/node':
         specifier: catalog:typescript
         version: 26.6.12
@@ -1235,8 +1235,8 @@ packages:
     resolution: {integrity: sha512-yOZ4Fq7szYty3KwAYADr66WhT27kwK41U26WgV08pWkp27WZFtdjuwJSzzgp5bTmSQe/q9DA1MU0W+j+KbXtZw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@playwright/test@1.66.0':
-    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
+  '@playwright/test@1.66.1':
+    resolution: {integrity: sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2386,8 +2386,18 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
+    engines: {node: '>=20'}
+    hasBin: true
+
   playwright@1.66.0:
     resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+    engines: {node: '>=20'}
+    hasBin: true
+
+  playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2976,57 +2986,57 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mizchi/mutator-bun@0.5.9(@playwright/test@1.66.0)':
+  '@mizchi/mutator-bun@0.5.9(@playwright/test@1.66.1)':
     dependencies:
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
     transitivePeerDependencies:
       - '@playwright/test'
 
-  '@mizchi/mutator-core@0.5.9(@playwright/test@1.66.0)':
+  '@mizchi/mutator-core@0.5.9(@playwright/test@1.66.1)':
     dependencies:
-      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.1)
       magic-string: 1.4.5
       oxc-parser: 0.159.0
     transitivePeerDependencies:
       - '@playwright/test'
 
-  '@mizchi/mutator-jest@0.5.9(@playwright/test@1.66.0)':
+  '@mizchi/mutator-jest@0.5.9(@playwright/test@1.66.1)':
     dependencies:
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
     transitivePeerDependencies:
       - '@playwright/test'
 
-  '@mizchi/mutator-playwright@0.5.9(@playwright/test@1.66.0)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))':
+  '@mizchi/mutator-playwright@0.5.9(@playwright/test@1.66.1)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))':
     dependencies:
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
-      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
+      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.1)
     optionalDependencies:
-      '@playwright/test': 1.66.0
+      '@playwright/test': 1.66.1
       vite: '@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2)'
 
-  '@mizchi/mutator-typecheck@0.5.9(@playwright/test@1.66.0)':
+  '@mizchi/mutator-typecheck@0.5.9(@playwright/test@1.66.1)':
     dependencies:
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
     transitivePeerDependencies:
       - '@playwright/test'
 
-  '@mizchi/mutator-vitest@0.5.9(@playwright/test@1.66.0)(vitest@5.1.2)':
+  '@mizchi/mutator-vitest@0.5.9(@playwright/test@1.66.1)(vitest@5.1.2)':
     dependencies:
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
     optionalDependencies:
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(happy-dom@21.0.4)
     transitivePeerDependencies:
       - '@playwright/test'
 
-  '@mizchi/mutator@0.5.9(@playwright/test@1.66.0)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
+  '@mizchi/mutator@0.5.9(@playwright/test@1.66.1)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
     dependencies:
-      '@mizchi/mutator-bun': 0.5.9(@playwright/test@1.66.0)
-      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.0)
-      '@mizchi/mutator-jest': 0.5.9(@playwright/test@1.66.0)
-      '@mizchi/mutator-playwright': 0.5.9(@playwright/test@1.66.0)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))
-      '@mizchi/mutator-typecheck': 0.5.9(@playwright/test@1.66.0)
-      '@mizchi/mutator-vitest': 0.5.9(@playwright/test@1.66.0)(vitest@5.1.2)
-      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.0)
+      '@mizchi/mutator-bun': 0.5.9(@playwright/test@1.66.1)
+      '@mizchi/mutator-core': 0.5.9(@playwright/test@1.66.1)
+      '@mizchi/mutator-jest': 0.5.9(@playwright/test@1.66.1)
+      '@mizchi/mutator-playwright': 0.5.9(@playwright/test@1.66.1)(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))
+      '@mizchi/mutator-typecheck': 0.5.9(@playwright/test@1.66.1)
+      '@mizchi/mutator-vitest': 0.5.9(@playwright/test@1.66.1)(vitest@5.1.2)
+      '@mizchi/test-impact': 0.5.9(@playwright/test@1.66.1)
       chokidar: 6.0.0
       get-tsconfig: 4.14.3
     transitivePeerDependencies:
@@ -3035,13 +3045,13 @@ snapshots:
       - vite
       - vitest
 
-  '@mizchi/test-impact@0.5.9(@playwright/test@1.66.0)':
+  '@mizchi/test-impact@0.5.9(@playwright/test@1.66.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       oxc-parser: 0.159.0
       typescript: 6.0.3
     optionalDependencies:
-      '@playwright/test': 1.66.0
+      '@playwright/test': 1.66.1
 
   '@one-ini/wasm@0.2.1': {}
 
@@ -3283,9 +3293,9 @@ snapshots:
 
   '@oxlint/plugins@1.98.0': {}
 
-  '@playwright/test@1.66.0':
+  '@playwright/test@1.66.1':
     dependencies:
-      playwright: 1.66.0
+      playwright: 1.66.1
 
   '@polka/url@1.0.0-next.29': {}
 
@@ -4313,9 +4323,15 @@ snapshots:
 
   playwright-core@1.66.0: {}
 
+  playwright-core@1.66.1: {}
+
   playwright@1.66.0:
     dependencies:
       playwright-core: 1.66.0
+
+  playwright@1.66.1:
+    dependencies:
+      playwright-core: 1.66.1
 
   pngjs@7.0.0: {}
 
