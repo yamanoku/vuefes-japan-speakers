@@ -12,7 +12,7 @@ catalogs:
     tailwindcss: 4.3.5
   test:
     "@mizchi/mutator": 0.5.10
-    "@mizchi/mutator-playwright": 0.5.9
+    "@mizchi/mutator-playwright": 0.5.10
     "@playwright/test": 1.66.0
     "@vue/test-utils": 2.6.0
     happy-dom: 21.0.4
