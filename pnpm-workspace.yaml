@@ -21,7 +21,7 @@ catalogs:
   typescript:
     "@types/node": 26.6.12
     tsrs: 7.1.0-beta.tsrs3
-    typescript: 7.0.2
+    typescript: 7.1.2
   vite:
     vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vue:
