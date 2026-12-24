@@ -30,8 +30,9 @@ __oxlint_plugin_vize_temp__
 .env.*
 !.env.example
 
-# wrangler files
+# Cloudflare local state
 .wrangler
+.cloudflare
 .dev.vars*
 !.dev.vars.example
 .vitest/

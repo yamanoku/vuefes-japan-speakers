@@ -43,6 +43,11 @@
       "matchPackageNames": ["vize", "@vizejs/**", "oxlint", "oxlint-plugin-vize"]
     },
     {
+      "description": "Cloudflare CLI と Wrangler 委譲をまとめて上げる",
+      "groupName": "cloudflare workers toolchain",
+      "matchPackageNames": ["cf", "wrangler"]
+    },
+    {
       "description": "Vite Plus関連のパッケージは1つのPRにまとめる",
       "groupName": "Vite packages",
       "matchPackageNames": [

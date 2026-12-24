@@ -65,6 +65,8 @@ minimumReleaseAgeExclude:
   - "@mizchi/*"
   - tsrs
   - "@tsrs/*"
+  - cf
+  - wrangler
 overrides:
   vite@*: catalog:vp
   vitest@*: catalog:vp
