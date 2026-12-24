@@ -3,7 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "prepare": "vp config"
+    "prepare": "vp config",
+    "build": "vp build",
+    "cf:output": "cf-wrangler build",
+    "deploy": "pnpm build && pnpm cf:output && cf deploy --prebuilt",
+    "deploy:version": "pnpm build && pnpm cf:output && cf workers versions create --prebuilt"
   },
   "dependencies": {
     "@tailwindcss/vite": "catalog:css",
@@ -22,6 +26,7 @@
     "@vizejs/vite-plugin-musea": "catalog:musea",
     "@vue/test-utils": "catalog:test",
     "axe-core": "catalog:musea",
+    "cf": "1.4.0",
     "esbuild": "catalog:musea",
     "happy-dom": "catalog:test",
     "oxlint": "catalog:vize",
@@ -32,7 +37,8 @@
     "vite": "catalog:vite",
     "vite-plus": "catalog:vp",
     "vitest": "catalog:vp",
-    "vize": "catalog:vize"
+    "vize": "catalog:vize",
+    "wrangler": "4.177.0"
   },
   "packageManager": "pnpm@12.29.0"
 }
