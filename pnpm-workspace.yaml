@@ -30,14 +30,14 @@ catalogs:
   vuerend:
     "@vuerend/core": 1.0.0-rc.2
   musea:
-    "@vizejs/vite-plugin-musea": 0.916.0
+    "@vizejs/vite-plugin-musea": 0.935.0
     axe-core: 4.14.1
     esbuild: 0.28.2
   vize:
-    "@vizejs/vite-plugin": 0.916.0
-    oxlint: 1.98.0
-    oxlint-plugin-vize: 0.916.0
-    vize: 0.916.0
+    "@vizejs/vite-plugin": 0.935.0
+    oxlint: 1.99.0
+    oxlint-plugin-vize: 0.935.0
+    vize: 0.935.0
   vp:
     vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
     vite-plus: 1.11.0
