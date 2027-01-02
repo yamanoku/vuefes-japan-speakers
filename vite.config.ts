@@ -75,6 +75,9 @@ export default defineConfig({
   },
   test: {
     include: ["src/**/*.test.ts"],
+    // Reuse the browser worker across files. vitest doctor passed a shuffled
+    // file order for this suite; per-file isolation was most of the runtime.
+    isolate: false,
     browser: {
       enabled: true,
       provider: playwright(),
